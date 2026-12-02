@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mua trước trả sau – BotBonnie WebChat demo prototype</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="bnpl">
+<div class="demo-strip" role="note">Bản demo BotBonnie WebChat, không phải website chính thức của Fundiin. · Demo prototype, not the official Fundiin website and not affiliated with Fundiin. No sign-ups, loans or payments are processed.</div>
+
+<header class="site-header">
+  <div class="header-card">
+    <a class="brand" href="index.html" aria-label="Fundiin (logo placeholder)">Fundiin</a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="bnpl.html" aria-current="page">Mua trước trả sau <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></a>
+      <a href="vay-tin-chap.html">Vay tín chấp</a>
+      <a href="#" data-inert>Thẻ tín dụng</a>
+      <a href="#" data-inert>Developers</a>
+      <a href="#" data-inert>Về Fundiin</a>
+      <a href="#" data-inert>Tin tức</a>
+    </nav>
+    <button class="cta" data-inert>Trải nghiệm ngay <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9.5 3.500L14 8l-4.5 4.5"/></svg></button>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="product-hero">
+      <h1>Mua trước trả sau</h1>
+      <div class="ph-grid">
+        <div>
+          <h2>0% lãi suất, không phí ẩn</h2>
+          <p>Giúp bạn sở hữu sản phẩm, dịch vụ ngay hôm nay và thanh toán linh hoạt theo nhiều kỳ phù hợp với khả năng chi tiêu.</p>
+          <button class="btn-dark" data-inert>Đăng ký ngay <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9.5 3.5L14 8l-4.5 4.5"/></svg></button>
+        </div>
+        <div class="ph" role="img" aria-label="Illustration placeholder">Cart illustration<br>(original needed)</div>
+      </div>
+    </section>
+  </div>
+  <section class="carousel" aria-label="Promotions">
+    <button class="arrow prev" aria-label="Previous" data-inert><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L5 8l5 5"/></svg></button>
+    <div class="banners">
+      <div class="ph" role="img" aria-label="Promotion banner placeholder">Promotion banner 1<br>(original needed)</div>
+      <div class="ph" role="img" aria-label="Promotion banner placeholder">Promotion banner 2<br>(original needed)</div>
+    </div>
+    <button class="arrow next" aria-label="Next" data-inert><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg></button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+<script>
+  // Never place BotBonnie API tokens, API secrets, or CRM keys in static frontend code.
+  const BOTBONNIE_PAGE_ID = "page-26e22ed6a72042ff8e5c2a57";
+
+  window.BBAsyncInit = function () {
+    BB.init({
+      appId: BOTBONNIE_PAGE_ID
+    });
+  };
+</script>
+<script async type="text/javascript" src="https://asset.botbonnie.com/sdk/sdk.js"></script>
+</body>
+</html>
